@@ -50,6 +50,17 @@ local GAMES = {
             },
         },
     },
+MM2 = {
+        gameIds = { 142823291 },
+        placeIds = { 142823291 },
+        default = "MM2",
+        scripts = {
+            Fisch = {
+                url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/main/MM2.lua",
+                aliases = { "mm2", "murdermystery2" },
+            },
+        },
+    },
     AA = {
         gameIds = { 3183403065 },
         placeIds = {
