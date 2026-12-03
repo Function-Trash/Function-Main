@@ -33,7 +33,7 @@ local GAMES = {
         default = "Demonology",
         scripts = {
             Demonology = {
-                url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/main/Demonology.lua",
+                url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/refs/heads/main/Demonology.lua",
                  aliases = { "demonology", "demon" },
             },
         },
