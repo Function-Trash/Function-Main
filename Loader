@@ -25,6 +25,16 @@ local GAMES = {
             },
         },
     },
+    Demonology = {
+        placeIds = { 18794863104 },
+        default = "Demonology",
+        scripts = {
+            Demonology = {
+                url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/main/Demonology.lua",
+                liases = { "demonology", "demon" },
+            },
+        },
+    },
     Fisch = {
         gameIds = { 5750914919 },
         placeIds = { 16732694052 },
