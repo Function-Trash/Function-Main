@@ -26,17 +26,19 @@ local GAMES = {
         },
     },
     Demonology = {
-        gameIds = { 18199615050 },
-        placeIds = {18199615050,18794863104},
+        gameIds = { 6170143659 },
+        placeIds = {
+            18199615050, -- Lobby
+            18794863104, -- Gameplay
+        },
         default = "Demonology",
         scripts = {
             Demonology = {
-                url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/refs/heads/main/Demonology.lua",
-                 aliases = { "demonology", "demon" },
+                url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/main/Demonology.lua",
+                aliases = { "demonology", "demon" },
             },
         },
     },
-},
     Fisch = {
         gameIds = { 5750914919 },
         placeIds = { 16732694052 },
