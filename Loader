@@ -26,12 +26,15 @@ local GAMES = {
         },
     },
     Demonology = {
-        placeIds = { 18794863104 },
+        placeIds = {
+            18199615050, -- Lobby
+            18794863104, -- Gameplay
+        },
         default = "Demonology",
         scripts = {
             Demonology = {
                 url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/main/Demonology.lua",
-                liases = { "demonology", "demon" },
+                 aliases = { "demonology", "demon" },
             },
         },
     },
