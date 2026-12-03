@@ -26,10 +26,8 @@ local GAMES = {
         },
     },
     Demonology = {
-        placeIds = {
-            18199615050, -- Lobby
-            18794863104, -- Gameplay
-        },
+        gameIds = { 18199615050 },
+        placeIds = {18199615050,18794863104},
         default = "Demonology",
         scripts = {
             Demonology = {
@@ -38,6 +36,7 @@ local GAMES = {
             },
         },
     },
+},
     Fisch = {
         gameIds = { 5750914919 },
         placeIds = { 16732694052 },
