@@ -61,6 +61,17 @@ MM2 = {
             },
         },
     },
+VoxSea = {
+        gameIds = { 104067066727140 },
+        placeIds = { 104067066727140 },
+        default = "VoxSea",
+        scripts = {
+            Fisch = {
+                url = "https://raw.githubusercontent.com/Function-Trash/Function-Main/main/VoxSea.lua",
+                aliases = { "voxsea", "Voxsea" },
+            },
+        },
+    },
     AA = {
         gameIds = { 3183403065 },
         placeIds = {
